@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="Image/corebitfirmware.png" width="100%" alt="CoreBit Development">
+  <img src="Image/Corebitfirmware.png" width="100%" alt="CoreBit Development">
 </p>
